@@ -1,0 +1,130 @@
+{
+	"AssetInfoVersion": 2,
+	"ShaderCodeToAssets": [
+		{
+			"ShaderMapHash": "F149BD6EE6184A5B82C318514D9D9037ADE805A0",
+			"Assets": [
+				"/UGC3252855/Blueprints/Vehicles/External/GoKart/Materials/M_E_Master"
+			]
+		},
+		{
+			"ShaderMapHash": "727872E0B79543058F8ACE76B712F550BC759438",
+			"Assets": [
+				"/UGC3252855/Materials/M_TileMaster"
+			]
+		},
+		{
+			"ShaderMapHash": "FD2C9E370A00F9F6033382C11A679DAF063B1EBF",
+			"Assets": [
+				"/UGC3252855/Materials/M_Rough_TwoSided"
+			]
+		},
+		{
+			"ShaderMapHash": "D0D5F6EFFE9CF9DFDA2D2C8B60E2592D432B2CE2",
+			"Assets": [
+				"/UGC3252855/Materials/M_EmissiveMaster"
+			]
+		},
+		{
+			"ShaderMapHash": "EBD667F86111A87321BCE57670BA8D9635B02B56",
+			"Assets": [
+				"/UGC3252855/Materials/M_DiffuseBasic"
+			]
+		},
+		{
+			"ShaderMapHash": "BD77C60E8FEBD48B3E408A3B47A015114844F41D",
+			"Assets": [
+				"/UGC3252855/Materials/M_ColorMaster"
+			]
+		},
+		{
+			"ShaderMapHash": "7A73B26C0D2717EF4759D3BA7CCD04305ABCC852",
+			"Assets": [
+				"/Niagara/DefaultAssets/DefaultRIbbonMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "48EAFD03117DFF15FAAAC8C7F9000A5DA1603274",
+			"Assets": [
+				"/Niagara/DefaultAssets/DefaultSpriteMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "45800F42FEB36EE5206E8963B64024740CB51E0B",
+			"Assets": [
+				"/UGC3252855/Materials/M_PlainEmissive"
+			]
+		},
+		{
+			"ShaderMapHash": "20A90ACCA973A874881C41474D54A9953B1A2D87",
+			"Assets": [
+				"/UGC3252855/Materials/M_GhostMaster"
+			]
+		},
+		{
+			"ShaderMapHash": "ECCA581A2314768B43E3513794BD85C4634C2E2B",
+			"Assets": [
+				"/UGC3252855/Blueprints/Vehicles/External/GoKart/Materials/M_VR",
+				"/UGC3252855/Blueprints/Vehicles/External/GoKart/Materials/M_UFO"
+			]
+		},
+		{
+			"ShaderMapHash": "9226A1AFCCC7AAB097566ED0BD3AC84ACF4E18D1",
+			"Assets": [
+				"/UGC3252855/Blueprints/Vehicles/Skins/GoKart/Caution/M_GoKart_Caution_Logo2",
+				"/UGC3252855/Blueprints/Vehicles/Skins/GoKart/Caution/M_GoKart_Caution_Logo1"
+			]
+		},
+		{
+			"ShaderMapHash": "AC70276CCE59ED7C442CD83415348C12EEA42751",
+			"Assets": [
+				"/UGC3252855/Blueprints/Objects/Assets/ArrowPanel/M_ArrowPanel"
+			]
+		},
+		{
+			"ShaderMapHash": "65DAB59B53613182412A82CD862D0ADE2692811D",
+			"Assets": [
+				"/UGC3252855/Materials/M_MaskedMaster"
+			]
+		},
+		{
+			"ShaderMapHash": "CE3F30825C9AA22FC7E4783819FED3FD3C237041",
+			"Assets": [
+				"/UGC3252855/Materials/M_ColormaskMaster"
+			]
+		},
+		{
+			"ShaderMapHash": "694ACAEE8EA985DADA92FF319747C71E378AEFE6",
+			"Assets": [
+				"/UGC3252855/Materials/M_ColormaskEmissive"
+			]
+		},
+		{
+			"ShaderMapHash": "7289D597403B65E00CC66D4DD1EBA9FBDB2F1844",
+			"Assets": [
+				"/UGC3252855/Materials/M_DiffuseMaster"
+			]
+		},
+		{
+			"ShaderMapHash": "E1B8D9BD6543BE08479503C931778118582AC8DC",
+			"Assets": [
+				"/UGC3252855/Materials/M_RGBMaster"
+			]
+		},
+		{
+			"ShaderMapHash": "D59D87C58B5FC86E12ACBF27195C24921B5EF74C",
+			"Assets": [
+				"/UGC3252855/Blueprints/Vehicles/External/GoKart/Materials/MI_KartMuffler01"
+			]
+		},
+		{
+			"ShaderMapHash": "135BE55FF0C734442B6270155D57B34DF2E52FD9",
+			"Assets": [
+				"/UGC3252855/Blueprints/Vehicles/External/GoKart/Materials/MI_KartFrame01",
+				"/UGC3252855/Blueprints/Vehicles/External/GoKart/Materials/MI_KartBody01",
+				"/UGC3252855/Blueprints/Vehicles/Skins/GoKart/Caution/MI_GoKart_Caution_Body",
+				"/UGC3252855/Blueprints/Vehicles/Skins/GoKart/Caution/MI_GoKart_Caution_Frame"
+			]
+		}
+	]
+}

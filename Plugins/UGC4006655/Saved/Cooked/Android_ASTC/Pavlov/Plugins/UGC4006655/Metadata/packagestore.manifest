@@ -1,0 +1,585 @@
+{
+	"Files": [
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/UI/UI_SteeringWheel.uasset",
+			"ChunkId": "67f6c8fbb64b324700000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Chopper/Wheel_Chopper_Front.uasset",
+			"ChunkId": "b417cbc5772ed2dd00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Chopper/Wheel_Chopper_Back.uasset",
+			"ChunkId": "a5f427cadb01d90100000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Chopper/SK_Chopper_Skeleton.uasset",
+			"ChunkId": "6e24af3bd79e6e8400000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Chopper/SK_Chopper_PhysicsAsset.uasset",
+			"ChunkId": "da63f733bccda22e00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Chopper/CMP_Occupant_Chopper.uasset",
+			"ChunkId": "1e0a7dd045174add00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Chopper/Chopper_Torque_Curve.uasset",
+			"ChunkId": "3605be01c8ef39ff00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/Wheel_Buggy_Front.uasset",
+			"ChunkId": "035c55567c7a896900000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/Wheel_Buggy_Back.uasset",
+			"ChunkId": "e02325139984291900000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/SK_Buggy_Skeleton.uasset",
+			"ChunkId": "d6d9639fb53c48f900000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/SK_Buggy_PhysicsAsset.uasset",
+			"ChunkId": "3a4e8ae8db733fa600000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/definition.uasset",
+			"ChunkId": "00ed7897ad45e57600000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Chopper/Materials/MI_ChopperLogo.uasset",
+			"ChunkId": "9f4552f817bea62f00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Chopper/Materials/MI_ChopperMetal.uasset",
+			"ChunkId": "78628264e25bb0c500000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Chopper/Materials/MI_ChopperBody.uasset",
+			"ChunkId": "fff6c6b9083c14b100000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/Materials/MI_BuggyWheels.uasset",
+			"ChunkId": "ee43bf6fffa6ba5200000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/Materials/MI_BuggySteering.uasset",
+			"ChunkId": "f47cd2896b6f8cb900000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/Materials/MI_BuggyBody.uasset",
+			"ChunkId": "c12e77909460d81300000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Chopper/SK_Chopper.uasset",
+			"ChunkId": "dcdcc939f1d534f200000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Chopper/Materials/Textures/T_Chopper_ORM.uasset",
+			"ChunkId": "53cfae40c6b0d11e00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Chopper/Materials/Textures/T_Chopper_ORM.ubulk",
+			"ChunkId": "53cfae40c6b0d11e00000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Chopper/Materials/Textures/T_Chopper_E.uasset",
+			"ChunkId": "4115eae274f509f800000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Chopper/Materials/Textures/T_Chopper_E.ubulk",
+			"ChunkId": "4115eae274f509f800000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/SK_Buggy.uasset",
+			"ChunkId": "e9c355569d9569d700000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Chopper/Veh_Chopper.uasset",
+			"ChunkId": "c0f0ef566edce27000000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Chopper/AnimBP_Chopper.uasset",
+			"ChunkId": "08e2ec5ce55f279700000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/Veh_Buggy.uasset",
+			"ChunkId": "dc2539115c91fe7100000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/CMP_Occupant_BuggyDriver.uasset",
+			"ChunkId": "bcc9a2e66c17760900000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/AnimBP_Buggy.uasset",
+			"ChunkId": "ab06a811b073d27f00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/VehicleTester/VehicleTester.uasset",
+			"ChunkId": "0f9f4f23af18d9fd00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/KVP_ModInitializer.uasset",
+			"ChunkId": "ff4a46611940bb0b00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/Materials/Textures/T_Buggy-2_E.uasset",
+			"ChunkId": "48435e123620ecc700000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/Materials/Textures/T_Buggy-2_E.ubulk",
+			"ChunkId": "48435e123620ecc700000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/Materials/Textures/T_Buggy-1_D.uasset",
+			"ChunkId": "8046c11afbcf3fa200000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/Materials/Textures/T_Buggy-1_D.ubulk",
+			"ChunkId": "8046c11afbcf3fa200000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Chopper/Materials/Textures/T_Chopper_D.uasset",
+			"ChunkId": "ed4b359cacd3eb3e00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Chopper/Materials/Textures/T_Chopper_D.ubulk",
+			"ChunkId": "ed4b359cacd3eb3e00000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/Materials/Textures/T_Buggy-2_ORM.uasset",
+			"ChunkId": "3906de1b557225dd00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/Materials/Textures/T_Buggy-2_ORM.ubulk",
+			"ChunkId": "3906de1b557225dd00000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/Materials/Textures/T_Buggy-2_N.uasset",
+			"ChunkId": "4da53eeef03f578900000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/Materials/Textures/T_Buggy-2_N.ubulk",
+			"ChunkId": "4da53eeef03f578900000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/Materials/Textures/T_Buggy-2_D.uasset",
+			"ChunkId": "a262bdc6bacb445f00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/Materials/Textures/T_Buggy-2_D.ubulk",
+			"ChunkId": "a262bdc6bacb445f00000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/Materials/Textures/T_Buggy-1_ORM.uasset",
+			"ChunkId": "c2e48ae86efc88bc00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/Materials/Textures/T_Buggy-1_ORM.ubulk",
+			"ChunkId": "c2e48ae86efc88bc00000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/Materials/Textures/T_Buggy-1_N.uasset",
+			"ChunkId": "423c65cfe0af012200000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/Materials/Textures/T_Buggy-1_N.ubulk",
+			"ChunkId": "423c65cfe0af012200000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Materials/Textures/White.uasset",
+			"ChunkId": "d63f193d596f919c00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Materials/Textures/White.ubulk",
+			"ChunkId": "d63f193d596f919c00000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Materials/Textures/BlankORM.uasset",
+			"ChunkId": "a0263d948fe98a5500000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Materials/Textures/BlankORM.ubulk",
+			"ChunkId": "a0263d948fe98a5500000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Materials/Textures/Black.uasset",
+			"ChunkId": "e89d26879643daf700000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Materials/Textures/Black.ubulk",
+			"ChunkId": "e89d26879643daf700000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Chopper/Materials/Textures/T_Logo.uasset",
+			"ChunkId": "cf45351396e86bf000000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Chopper/Materials/Textures/T_Logo.ubulk",
+			"ChunkId": "cf45351396e86bf000000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/Materials/Textures/T_BuggyBody_ORM.uasset",
+			"ChunkId": "da054af70f8abab300000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/Materials/Textures/T_BuggyBody_ORM.ubulk",
+			"ChunkId": "da054af70f8abab300000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/Materials/Textures/T_BuggyBody_N.uasset",
+			"ChunkId": "bf9fc5b9af596c1500000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/Materials/Textures/T_BuggyBody_N.ubulk",
+			"ChunkId": "bf9fc5b9af596c1500000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/Materials/Textures/T_BuggyBody_D.uasset",
+			"ChunkId": "6f4d6ba791d3c71000000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Vehicles/Buggy/Materials/Textures/T_BuggyBody_D.ubulk",
+			"ChunkId": "6f4d6ba791d3c71000000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Materials/M_MaterialBasic.uasset",
+			"ChunkId": "9a9b8ca28d30afb700000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4006655/Content/Materials/M_VehicleMaster.uasset",
+			"ChunkId": "8eaa606df30e21aa00000001"
+		}
+	],
+	"Packages": [
+		{
+			"Name": "/UGC4006655/Vehicles/Buggy/UI/UI_SteeringWheel",
+			"ExportBundleChunkIds": [
+				"67f6c8fbb64b324700000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Chopper/Wheel_Chopper_Front",
+			"ExportBundleChunkIds": [
+				"b417cbc5772ed2dd00000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Chopper/Wheel_Chopper_Back",
+			"ExportBundleChunkIds": [
+				"a5f427cadb01d90100000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Chopper/SK_Chopper_Skeleton",
+			"ExportBundleChunkIds": [
+				"6e24af3bd79e6e8400000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Chopper/SK_Chopper_PhysicsAsset",
+			"ExportBundleChunkIds": [
+				"da63f733bccda22e00000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Chopper/CMP_Occupant_Chopper",
+			"ExportBundleChunkIds": [
+				"1e0a7dd045174add00000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Chopper/Chopper_Torque_Curve",
+			"ExportBundleChunkIds": [
+				"3605be01c8ef39ff00000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Buggy/Wheel_Buggy_Front",
+			"ExportBundleChunkIds": [
+				"035c55567c7a896900000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Buggy/Wheel_Buggy_Back",
+			"ExportBundleChunkIds": [
+				"e02325139984291900000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Buggy/SK_Buggy_Skeleton",
+			"ExportBundleChunkIds": [
+				"d6d9639fb53c48f900000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Buggy/SK_Buggy_PhysicsAsset",
+			"ExportBundleChunkIds": [
+				"3a4e8ae8db733fa600000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/definition",
+			"ExportBundleChunkIds": [
+				"00ed7897ad45e57600000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Chopper/Materials/MI_ChopperLogo",
+			"ExportBundleChunkIds": [
+				"9f4552f817bea62f00000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Chopper/Materials/MI_ChopperMetal",
+			"ExportBundleChunkIds": [
+				"78628264e25bb0c500000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Chopper/Materials/MI_ChopperBody",
+			"ExportBundleChunkIds": [
+				"fff6c6b9083c14b100000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Buggy/Materials/MI_BuggyWheels",
+			"ExportBundleChunkIds": [
+				"ee43bf6fffa6ba5200000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Buggy/Materials/MI_BuggySteering",
+			"ExportBundleChunkIds": [
+				"f47cd2896b6f8cb900000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Buggy/Materials/MI_BuggyBody",
+			"ExportBundleChunkIds": [
+				"c12e77909460d81300000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Chopper/SK_Chopper",
+			"ExportBundleChunkIds": [
+				"dcdcc939f1d534f200000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Chopper/Materials/Textures/T_Chopper_ORM",
+			"ExportBundleChunkIds": [
+				"53cfae40c6b0d11e00000001"
+			],
+			"BulkDataChunkIds": [
+				"53cfae40c6b0d11e00000002"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Chopper/Materials/Textures/T_Chopper_E",
+			"ExportBundleChunkIds": [
+				"4115eae274f509f800000001"
+			],
+			"BulkDataChunkIds": [
+				"4115eae274f509f800000002"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Buggy/SK_Buggy",
+			"ExportBundleChunkIds": [
+				"e9c355569d9569d700000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Chopper/Veh_Chopper",
+			"ExportBundleChunkIds": [
+				"c0f0ef566edce27000000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Chopper/AnimBP_Chopper",
+			"ExportBundleChunkIds": [
+				"08e2ec5ce55f279700000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Buggy/Veh_Buggy",
+			"ExportBundleChunkIds": [
+				"dc2539115c91fe7100000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Buggy/CMP_Occupant_BuggyDriver",
+			"ExportBundleChunkIds": [
+				"bcc9a2e66c17760900000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Buggy/AnimBP_Buggy",
+			"ExportBundleChunkIds": [
+				"ab06a811b073d27f00000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/VehicleTester/VehicleTester",
+			"ExportBundleChunkIds": [
+				"0f9f4f23af18d9fd00000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/KVP_ModInitializer",
+			"ExportBundleChunkIds": [
+				"ff4a46611940bb0b00000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Buggy/Materials/Textures/T_Buggy-2_E",
+			"ExportBundleChunkIds": [
+				"48435e123620ecc700000001"
+			],
+			"BulkDataChunkIds": [
+				"48435e123620ecc700000002"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Buggy/Materials/Textures/T_Buggy-1_D",
+			"ExportBundleChunkIds": [
+				"8046c11afbcf3fa200000001"
+			],
+			"BulkDataChunkIds": [
+				"8046c11afbcf3fa200000002"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Chopper/Materials/Textures/T_Chopper_D",
+			"ExportBundleChunkIds": [
+				"ed4b359cacd3eb3e00000001"
+			],
+			"BulkDataChunkIds": [
+				"ed4b359cacd3eb3e00000002"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Buggy/Materials/Textures/T_Buggy-2_ORM",
+			"ExportBundleChunkIds": [
+				"3906de1b557225dd00000001"
+			],
+			"BulkDataChunkIds": [
+				"3906de1b557225dd00000002"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Buggy/Materials/Textures/T_Buggy-2_N",
+			"ExportBundleChunkIds": [
+				"4da53eeef03f578900000001"
+			],
+			"BulkDataChunkIds": [
+				"4da53eeef03f578900000002"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Buggy/Materials/Textures/T_Buggy-2_D",
+			"ExportBundleChunkIds": [
+				"a262bdc6bacb445f00000001"
+			],
+			"BulkDataChunkIds": [
+				"a262bdc6bacb445f00000002"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Buggy/Materials/Textures/T_Buggy-1_ORM",
+			"ExportBundleChunkIds": [
+				"c2e48ae86efc88bc00000001"
+			],
+			"BulkDataChunkIds": [
+				"c2e48ae86efc88bc00000002"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Buggy/Materials/Textures/T_Buggy-1_N",
+			"ExportBundleChunkIds": [
+				"423c65cfe0af012200000001"
+			],
+			"BulkDataChunkIds": [
+				"423c65cfe0af012200000002"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Materials/Textures/White",
+			"ExportBundleChunkIds": [
+				"d63f193d596f919c00000001"
+			],
+			"BulkDataChunkIds": [
+				"d63f193d596f919c00000002"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Materials/Textures/BlankORM",
+			"ExportBundleChunkIds": [
+				"a0263d948fe98a5500000001"
+			],
+			"BulkDataChunkIds": [
+				"a0263d948fe98a5500000002"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Materials/Textures/Black",
+			"ExportBundleChunkIds": [
+				"e89d26879643daf700000001"
+			],
+			"BulkDataChunkIds": [
+				"e89d26879643daf700000002"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Chopper/Materials/Textures/T_Logo",
+			"ExportBundleChunkIds": [
+				"cf45351396e86bf000000001"
+			],
+			"BulkDataChunkIds": [
+				"cf45351396e86bf000000002"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Buggy/Materials/Textures/T_BuggyBody_ORM",
+			"ExportBundleChunkIds": [
+				"da054af70f8abab300000001"
+			],
+			"BulkDataChunkIds": [
+				"da054af70f8abab300000002"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Buggy/Materials/Textures/T_BuggyBody_N",
+			"ExportBundleChunkIds": [
+				"bf9fc5b9af596c1500000001"
+			],
+			"BulkDataChunkIds": [
+				"bf9fc5b9af596c1500000002"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Vehicles/Buggy/Materials/Textures/T_BuggyBody_D",
+			"ExportBundleChunkIds": [
+				"6f4d6ba791d3c71000000001"
+			],
+			"BulkDataChunkIds": [
+				"6f4d6ba791d3c71000000002"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Materials/M_MaterialBasic",
+			"ExportBundleChunkIds": [
+				"9a9b8ca28d30afb700000001"
+			]
+		},
+		{
+			"Name": "/UGC4006655/Materials/M_VehicleMaster",
+			"ExportBundleChunkIds": [
+				"8eaa606df30e21aa00000001"
+			]
+		}
+	]
+}

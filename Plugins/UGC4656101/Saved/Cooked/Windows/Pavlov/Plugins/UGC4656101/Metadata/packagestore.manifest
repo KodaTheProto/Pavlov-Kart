@@ -1,0 +1,1426 @@
+{
+	"Files": [
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/ForestValley/SM_ForestValley.uasset",
+			"ChunkId": "3c76422ea28869ee00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/CanyonLoop/SM_JaredTrack.uasset",
+			"ChunkId": "53ca121473cffa3500000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Cascade/T_CascadeLandscape.uasset",
+			"ChunkId": "00477d6e47d6c40100000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Cascade/T_CascadeLandscape.ubulk",
+			"ChunkId": "00477d6e47d6c40100000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Snowpeak/SM_Tree_5_FoliageType.uasset",
+			"ChunkId": "c433b91be20e0a9200000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Snowpeak/SM_Tree_4_FoliageType.uasset",
+			"ChunkId": "76fc00f4f6e1159500000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Snowpeak/SM_Tree_3_FoliageType.uasset",
+			"ChunkId": "4c99ec22d978c90700000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/CanyonLoop/T_CanyonLoop.uasset",
+			"ChunkId": "49fe096d8a941dd300000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/CanyonLoop/CanyonLoop_BuiltData.uasset",
+			"ChunkId": "76d8178786e3986d00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/CanyonLoop/CanyonLoop_BuiltData.ubulk",
+			"ChunkId": "76d8178786e3986d00000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/PavlovCircuit/T_PavlovCircuitLandscape.uasset",
+			"ChunkId": "2c4f79658289a83c00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Cascade/T_Cascade.uasset",
+			"ChunkId": "4e82218e85f5fe0000000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Cascade/SM_Cascade.uasset",
+			"ChunkId": "797f9ed8eaf72ae500000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Cascade/Cascade_BuiltData.uasset",
+			"ChunkId": "2961485230cfe94500000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Cascade/Cascade_BuiltData.ubulk",
+			"ChunkId": "2961485230cfe94500000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/ForestValley/T_ForestValley.uasset",
+			"ChunkId": "e522fc641544392d00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/ForestValley/T_Debug8Landscape_D.uasset",
+			"ChunkId": "57c2f9767162b1d800000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/ForestValley/T_Debug8Landscape_D.ubulk",
+			"ChunkId": "57c2f9767162b1d800000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Cascade/Bone_Dry_Dunes.uasset",
+			"ChunkId": "1ce045969374c07400000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Cascade/Bone_Dry_Dunes.ubulk",
+			"ChunkId": "1ce045969374c07400000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/ForestValley/Toad_Harbor.uasset",
+			"ChunkId": "2f5755f8a56fa1ba00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/ForestValley/Toad_Harbor.ubulk",
+			"ChunkId": "2f5755f8a56fa1ba00000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/ForestValley/ForestValley_BuiltData.uasset",
+			"ChunkId": "37bfaff16124a28900000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/ForestValley/ForestValley_BuiltData.ubulk",
+			"ChunkId": "37bfaff16124a28900000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/CanyonLoop/Wario_Stadium.uasset",
+			"ChunkId": "17eeb1c06d0b4d8e00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/CanyonLoop/Wario_Stadium.ubulk",
+			"ChunkId": "17eeb1c06d0b4d8e00000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/CanyonLoop/T_JaredLoopLandscape.uasset",
+			"ChunkId": "0497aa587bb8b44200000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/PavlovCircuit/T_PavlovCircuit.uasset",
+			"ChunkId": "662db4c3eb77f49500000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/PavlovCircuit/SM_PavlovCircut.uasset",
+			"ChunkId": "c2502faf9ccde1aa00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/PavlovCircuit/PavlovCircuit_BuiltData.uasset",
+			"ChunkId": "51dd16418ece8c5400000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/PavlovCircuit/PavlovCircuit_BuiltData.ubulk",
+			"ChunkId": "51dd16418ece8c5400000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/VolcanoSummit/VolcanoSummit_BuiltData.uasset",
+			"ChunkId": "d114cc86377851e000000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/VolcanoSummit/VolcanoSummit_BuiltData.ubulk",
+			"ChunkId": "d114cc86377851e000000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/PavlovCircuit/Mario_Circut.uasset",
+			"ChunkId": "60124cefb8624ff200000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/PavlovCircuit/Mario_Circut.ubulk",
+			"ChunkId": "60124cefb8624ff200000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/VolcanoSummit/T_VolcanoSummit.uasset",
+			"ChunkId": "01f168f274999b0800000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/VolcanoSummit/T_VolcanicSummitLandscape_E.uasset",
+			"ChunkId": "c71fe1f4fc7dad7700000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/VolcanoSummit/T_VolcanicSummitLandscape_E.ubulk",
+			"ChunkId": "c71fe1f4fc7dad7700000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/VolcanoSummit/T_VolcanicSummitLandscape_D.uasset",
+			"ChunkId": "e786b4fcbd38684200000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/VolcanoSummit/T_VolcanicSummitLandscape_D.ubulk",
+			"ChunkId": "e786b4fcbd38684200000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/VolcanoSummit/T_Lava_E.uasset",
+			"ChunkId": "f60438d8fe7a6bb500000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/VolcanoSummit/T_Lava_E.ubulk",
+			"ChunkId": "f60438d8fe7a6bb500000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Snowpeak/T_SnowpeakLandscape.uasset",
+			"ChunkId": "a22aaaea1faf368800000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Snowpeak/T_SnowpeakLandscape.ubulk",
+			"ChunkId": "a22aaaea1faf368800000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Snowpeak/T_Snowpeak.uasset",
+			"ChunkId": "c5a86a4ed0fe0fc000000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Snowpeak/Snowpeak_BuiltData.uasset",
+			"ChunkId": "2ef58a997a1a1f1900000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Snowpeak/Snowpeak_BuiltData.ubulk",
+			"ChunkId": "2ef58a997a1a1f1900000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/VolcanoSummit/SM_VolcanoSummit.uasset",
+			"ChunkId": "f751065573c7654f00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/VolcanoSummit/Bowser_s_Castle.uasset",
+			"ChunkId": "a83af86381d97f3300000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/VolcanoSummit/Bowser_s_Castle.ubulk",
+			"ChunkId": "a83af86381d97f3300000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Snowpeak/SM_Tree_2_FoliageType.uasset",
+			"ChunkId": "56963b4ec673c80c00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Snowpeak/SM_Tree_1_FoliageType.uasset",
+			"ChunkId": "c8eb66dd265a5ba800000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Snowpeak/SM_SnowpeakTrack.uasset",
+			"ChunkId": "1756fb37ae35f53400000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/IceCavern/SM_CavernTrack.uasset",
+			"ChunkId": "015c612f6c8100da00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/ToyTrackSet/SM_RocketRaceway.uasset",
+			"ChunkId": "71b0ac34b8c08c3400000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/IceCavern/SM_Cavern.uasset",
+			"ChunkId": "ec2cd47bb94c912b00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/definition.uasset",
+			"ChunkId": "7985aaa26bc7934d00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Cascade/MI_CascadeLandscape.uasset",
+			"ChunkId": "ff2c7b5f6374121700000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/ForestValley/MI_Debug8Landscape.uasset",
+			"ChunkId": "fd60eb8785c1d2bc00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Cascade/Bone_Dry_Dunes_Cue.uasset",
+			"ChunkId": "20f2fe7f145338ac00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/ForestValley/Toad_Harbor_Cue.uasset",
+			"ChunkId": "d7e5009ca6c4219400000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/CanyonLoop/Wario_Stadium_Cue.uasset",
+			"ChunkId": "5eb45d45ed8d285e00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/CanyonLoop/MI_JaredLoopLandscape.uasset",
+			"ChunkId": "d62ff1a526ceb4a000000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/PavlovCircuit/MI_PavlovCircutLandscape.uasset",
+			"ChunkId": "3cd8a20bea0b28c500000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/PavlovCircuit/Mario_Circut_Cue.uasset",
+			"ChunkId": "9310789ab4bb155f00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/VolcanoSummit/MI_VolcanoSummitLandscape.uasset",
+			"ChunkId": "399337d5cdb9489400000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/VolcanoSummit/MI_Lava.uasset",
+			"ChunkId": "3e5fc605723177d900000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Snowpeak/MI_SnowpeakLandscape.uasset",
+			"ChunkId": "e4787d5ea87992f900000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/VolcanoSummit/Bowser_s_Castle_Cue.uasset",
+			"ChunkId": "ade7f14e5d7a7b5a00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Snowpeak/Avalanche_Speed_Cue.uasset",
+			"ChunkId": "aec9dfadff694e7300000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/ToyTrackSet/MI_RocketRacewayLandscape.uasset",
+			"ChunkId": "20d040fdf4015a1600000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/IceCavern/IceCavern_Cue.uasset",
+			"ChunkId": "a923f36ac50a504700000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/ToyTrackSet/Neo_Bowser_City_Cue.uasset",
+			"ChunkId": "1673135d85af6bf500000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Cascade/CascadeData.uasset",
+			"ChunkId": "da0b958a0e956e7200000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/ForestValley/ForestValleyData.uasset",
+			"ChunkId": "182e89915fd34cad00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/CanyonLoop/CanyonLoopData.uasset",
+			"ChunkId": "292bf3162097d29200000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/PavlovCircuit/PavlovCircuitData.uasset",
+			"ChunkId": "84571e85f26efd8800000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/VolcanoSummit/VolcanoSummitData.uasset",
+			"ChunkId": "033e251a3a94279800000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Snowpeak/SnowpeakData.uasset",
+			"ChunkId": "ac303f63ba5770a600000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/IceCavern/IceCavernData.uasset",
+			"ChunkId": "36e08ee2adb1f56200000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/ToyTrackSet/ToyTrackSetData.uasset",
+			"ChunkId": "efff9c29721c457500000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/ToyTrackSet/SM_RocketRacewayLandscape.uasset",
+			"ChunkId": "d97298e4f97609a300000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Snowpeak/Avalanche_Speed.uasset",
+			"ChunkId": "e1644b099ca7bbe800000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Snowpeak/Avalanche_Speed.ubulk",
+			"ChunkId": "e1644b099ca7bbe800000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/ToyTrackSet/T_ToyTrackSet.uasset",
+			"ChunkId": "40552b4e276bd49b00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/ToyTrackSet/T_RocketRacewayLandscape.uasset",
+			"ChunkId": "bd3c07fd8f439b0500000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/ToyTrackSet/T_RocketRacewayLandscape.ubulk",
+			"ChunkId": "bd3c07fd8f439b0500000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/ToyTrackSet/ToyTrackSet_BuiltData.uasset",
+			"ChunkId": "458cf4402d9c55d300000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/ToyTrackSet/ToyTrackSet_BuiltData.ubulk",
+			"ChunkId": "458cf4402d9c55d300000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/IceCavern/T_IceCavern.uasset",
+			"ChunkId": "cd983b82ebe4502e00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/IceCavern/IceCavern_BuiltData.uasset",
+			"ChunkId": "e6ecb3fcce8bab7c00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/IceCavern/IceCavern_BuiltData.ubulk",
+			"ChunkId": "e6ecb3fcce8bab7c00000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/IceCavern/IceCavernMusic.uasset",
+			"ChunkId": "b164f85e3ed7727600000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/IceCavern/IceCavernMusic.ubulk",
+			"ChunkId": "b164f85e3ed7727600000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/ToyTrackSet/Neo_Bowser_City.uasset",
+			"ChunkId": "db71d954f3a7f32900000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/ToyTrackSet/Neo_Bowser_City.ubulk",
+			"ChunkId": "db71d954f3a7f32900000002"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Cascade/SM_CascadeLandscape.uasset",
+			"ChunkId": "567aefac8a10df8800000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/ForestValley/SM_Debug8Landscape.uasset",
+			"ChunkId": "c37cf05a8e9cc5f000000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/CanyonLoop/SM_JaredLoopLandscape.uasset",
+			"ChunkId": "78a611abcfbf62ef00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/PavlovCircuit/SM_PavlovCircuitLandscape.uasset",
+			"ChunkId": "76ad8f9c3c1e7b5900000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/VolcanoSummit/SM_VolcanoSummitLandscape.uasset",
+			"ChunkId": "90432804175faa5500000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Snowpeak/SM_SnowpeakLandscape.uasset",
+			"ChunkId": "b06d55f5d7df6b6200000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/IceCavern/SM_IceCavernTerrain.uasset",
+			"ChunkId": "f9be26ab83ce094200000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Cascade/Cascade.umap",
+			"ChunkId": "33c80b5e041c803900000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/ForestValley/ForestValley.umap",
+			"ChunkId": "9bbd3b97bcb8c2cc00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/CanyonLoop/CanyonLoop.umap",
+			"ChunkId": "08b7b268f4b8921700000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/PavlovCircuit/PavlovCircuit.umap",
+			"ChunkId": "b967ec33eadb148000000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/VolcanoSummit/VolcanoSummit.umap",
+			"ChunkId": "6211df89414c510400000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/Snowpeak/Snowpeak.umap",
+			"ChunkId": "3705f7d9c960c8df00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/IceCavern/IceCavern.umap",
+			"ChunkId": "0f098a95168bd7ab00000001"
+		},
+		{
+			"Path": "Pavlov/Plugins/UGC4656101/Content/ToyTrackSet/ToyTrackSet.umap",
+			"ChunkId": "67ef591ce9ce4ef300000001"
+		},
+		{
+			"Path": "Engine/Plugins/Editor/GLTFImporter/Content/PerceivedBrightness.uasset",
+			"ChunkId": "feccd24e97052c7800000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/DefaultAssets/DefaultSpriteMaterial.uasset",
+			"ChunkId": "33014f0ae881a3a200000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/Enums/ENiagara_AttributeSamplingApplyOutput.uasset",
+			"ChunkId": "6942f8168c428dc300000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/Enums/ENiagaraShapeTorusMode.uasset",
+			"ChunkId": "a1d0e5eb623378d200000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/Enums/ENiagaraSphereDistributionMode.uasset",
+			"ChunkId": "a010c168a4039db900000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/Enums/ENiagaraTorusDistributionMode.uasset",
+			"ChunkId": "db927cfb04c3181c00000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/Enums/Location/ENiagara_BoxPlaneMode.uasset",
+			"ChunkId": "95879af688beefca00000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/Enums/Location/ENiagara_ConeMode.uasset",
+			"ChunkId": "1ec669cf9ab32e9200000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/Enums/Location/ENiagara_CylinderMode.uasset",
+			"ChunkId": "6da8969825749cd800000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/Enums/Location/ENiagara_LocationShapes.uasset",
+			"ChunkId": "edf9e6f5e7f91cb500000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/Enums/Location/ENiagaraRingDiscMode.uasset",
+			"ChunkId": "4754ff1a65a0526e00000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/Enums/Transforms/ENiagara_OffsetMode.uasset",
+			"ChunkId": "5ca3bfb86233f5dd00000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/Enums/Transforms/ENiagara_ScaleMode.uasset",
+			"ChunkId": "277e8cde468d29f200000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/Enums/Transforms/ENiagara_TransformOrder.uasset",
+			"ChunkId": "7a00aa76fcf1cec000000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/Enums/Transforms/ENiagara_TransformType.uasset",
+			"ChunkId": "e070ebd8dbab094500000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/Enums/ENiagaraAerodynamicDragPivotMode.uasset",
+			"ChunkId": "26c033bb58ba020f00000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/Enums/ENiagaraDragCoefficientShapeMode.uasset",
+			"ChunkId": "544b2a184903e33600000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/Enums/ENiagaraCurlNoiseQuality.uasset",
+			"ChunkId": "7f0cd591e5f21c8c00000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/Enums/Wind/ENiagaraWindCombingMode.uasset",
+			"ChunkId": "0a01553976da367200000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/Enums/Wind/ENiagaraWindFrictionDistanceMode.uasset",
+			"ChunkId": "c68631e009a55c1000000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/Enums/Wind/ENiagaraWindFrictionMode.uasset",
+			"ChunkId": "4bca6632d49743dd00000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/Enums/Wind/ENiagaraWindGroundMaskMode.uasset",
+			"ChunkId": "5b669ef0c5f98f2800000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/Enums/Wind/ENiagaraWindOffsetMode.uasset",
+			"ChunkId": "b3c80243ff45450000000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/Enums/Wind/ENiagaraWindTurbulenceContributionMode.uasset",
+			"ChunkId": "ab623204312d324700000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/Enums/Wind/ENiagaraWindTurbulenceFrequencyMode.uasset",
+			"ChunkId": "7190b2bae1260bc600000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/Enums/Wind/ENiagaraWindTurbulenceMode.uasset",
+			"ChunkId": "b42e2403f3f35f1f00000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/VectorFields/Assets/TilingCurl16.uasset",
+			"ChunkId": "110a6ebac442f41c00000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/VectorFields/Assets/TilingCurl32.uasset",
+			"ChunkId": "a835619b73eeaa1600000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/VectorFields/Assets/TilingCurl64.uasset",
+			"ChunkId": "7bf38c99711fc2ab00000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/Enums/SpriteRenderer/ENiagara_ScaleSpriteSize.uasset",
+			"ChunkId": "d544b77d346c2dc300000001"
+		},
+		{
+			"Path": "Engine/Plugins/FX/Niagara/Content/DefaultAssets/DefaultRIbbonMaterial.uasset",
+			"ChunkId": "f7987a39592d79c000000001"
+		}
+	],
+	"Packages": [
+		{
+			"Name": "/UGC4656101/ForestValley/SM_ForestValley",
+			"ExportBundleChunkIds": [
+				"3c76422ea28869ee00000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/CanyonLoop/SM_JaredTrack",
+			"ExportBundleChunkIds": [
+				"53ca121473cffa3500000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/Cascade/T_CascadeLandscape",
+			"ExportBundleChunkIds": [
+				"00477d6e47d6c40100000001"
+			],
+			"BulkDataChunkIds": [
+				"00477d6e47d6c40100000002"
+			]
+		},
+		{
+			"Name": "/UGC4656101/Snowpeak/SM_Tree_5_FoliageType",
+			"ExportBundleChunkIds": [
+				"c433b91be20e0a9200000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/Snowpeak/SM_Tree_4_FoliageType",
+			"ExportBundleChunkIds": [
+				"76fc00f4f6e1159500000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/Snowpeak/SM_Tree_3_FoliageType",
+			"ExportBundleChunkIds": [
+				"4c99ec22d978c90700000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/CanyonLoop/T_CanyonLoop",
+			"ExportBundleChunkIds": [
+				"49fe096d8a941dd300000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/CanyonLoop/CanyonLoop_BuiltData",
+			"ExportBundleChunkIds": [
+				"76d8178786e3986d00000001"
+			],
+			"BulkDataChunkIds": [
+				"76d8178786e3986d00000002"
+			]
+		},
+		{
+			"Name": "/UGC4656101/PavlovCircuit/T_PavlovCircuitLandscape",
+			"ExportBundleChunkIds": [
+				"2c4f79658289a83c00000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/Cascade/T_Cascade",
+			"ExportBundleChunkIds": [
+				"4e82218e85f5fe0000000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/Cascade/SM_Cascade",
+			"ExportBundleChunkIds": [
+				"797f9ed8eaf72ae500000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/Cascade/Cascade_BuiltData",
+			"ExportBundleChunkIds": [
+				"2961485230cfe94500000001"
+			],
+			"BulkDataChunkIds": [
+				"2961485230cfe94500000002"
+			]
+		},
+		{
+			"Name": "/UGC4656101/ForestValley/T_ForestValley",
+			"ExportBundleChunkIds": [
+				"e522fc641544392d00000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/ForestValley/T_Debug8Landscape_D",
+			"ExportBundleChunkIds": [
+				"57c2f9767162b1d800000001"
+			],
+			"BulkDataChunkIds": [
+				"57c2f9767162b1d800000002"
+			]
+		},
+		{
+			"Name": "/UGC4656101/Cascade/Bone_Dry_Dunes",
+			"ExportBundleChunkIds": [
+				"1ce045969374c07400000001"
+			],
+			"BulkDataChunkIds": [
+				"1ce045969374c07400000002"
+			]
+		},
+		{
+			"Name": "/UGC4656101/ForestValley/Toad_Harbor",
+			"ExportBundleChunkIds": [
+				"2f5755f8a56fa1ba00000001"
+			],
+			"BulkDataChunkIds": [
+				"2f5755f8a56fa1ba00000002"
+			]
+		},
+		{
+			"Name": "/UGC4656101/ForestValley/ForestValley_BuiltData",
+			"ExportBundleChunkIds": [
+				"37bfaff16124a28900000001"
+			],
+			"BulkDataChunkIds": [
+				"37bfaff16124a28900000002"
+			]
+		},
+		{
+			"Name": "/UGC4656101/CanyonLoop/Wario_Stadium",
+			"ExportBundleChunkIds": [
+				"17eeb1c06d0b4d8e00000001"
+			],
+			"BulkDataChunkIds": [
+				"17eeb1c06d0b4d8e00000002"
+			]
+		},
+		{
+			"Name": "/UGC4656101/CanyonLoop/T_JaredLoopLandscape",
+			"ExportBundleChunkIds": [
+				"0497aa587bb8b44200000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/PavlovCircuit/T_PavlovCircuit",
+			"ExportBundleChunkIds": [
+				"662db4c3eb77f49500000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/PavlovCircuit/SM_PavlovCircut",
+			"ExportBundleChunkIds": [
+				"c2502faf9ccde1aa00000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/PavlovCircuit/PavlovCircuit_BuiltData",
+			"ExportBundleChunkIds": [
+				"51dd16418ece8c5400000001"
+			],
+			"BulkDataChunkIds": [
+				"51dd16418ece8c5400000002"
+			]
+		},
+		{
+			"Name": "/UGC4656101/VolcanoSummit/VolcanoSummit_BuiltData",
+			"ExportBundleChunkIds": [
+				"d114cc86377851e000000001"
+			],
+			"BulkDataChunkIds": [
+				"d114cc86377851e000000002"
+			]
+		},
+		{
+			"Name": "/UGC4656101/PavlovCircuit/Mario_Circut",
+			"ExportBundleChunkIds": [
+				"60124cefb8624ff200000001"
+			],
+			"BulkDataChunkIds": [
+				"60124cefb8624ff200000002"
+			]
+		},
+		{
+			"Name": "/UGC4656101/VolcanoSummit/T_VolcanoSummit",
+			"ExportBundleChunkIds": [
+				"01f168f274999b0800000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/VolcanoSummit/T_VolcanicSummitLandscape_E",
+			"ExportBundleChunkIds": [
+				"c71fe1f4fc7dad7700000001"
+			],
+			"BulkDataChunkIds": [
+				"c71fe1f4fc7dad7700000002"
+			]
+		},
+		{
+			"Name": "/UGC4656101/VolcanoSummit/T_VolcanicSummitLandscape_D",
+			"ExportBundleChunkIds": [
+				"e786b4fcbd38684200000001"
+			],
+			"BulkDataChunkIds": [
+				"e786b4fcbd38684200000002"
+			]
+		},
+		{
+			"Name": "/UGC4656101/VolcanoSummit/T_Lava_E",
+			"ExportBundleChunkIds": [
+				"f60438d8fe7a6bb500000001"
+			],
+			"BulkDataChunkIds": [
+				"f60438d8fe7a6bb500000002"
+			]
+		},
+		{
+			"Name": "/UGC4656101/Snowpeak/T_SnowpeakLandscape",
+			"ExportBundleChunkIds": [
+				"a22aaaea1faf368800000001"
+			],
+			"BulkDataChunkIds": [
+				"a22aaaea1faf368800000002"
+			]
+		},
+		{
+			"Name": "/UGC4656101/Snowpeak/T_Snowpeak",
+			"ExportBundleChunkIds": [
+				"c5a86a4ed0fe0fc000000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/Snowpeak/Snowpeak_BuiltData",
+			"ExportBundleChunkIds": [
+				"2ef58a997a1a1f1900000001"
+			],
+			"BulkDataChunkIds": [
+				"2ef58a997a1a1f1900000002"
+			]
+		},
+		{
+			"Name": "/UGC4656101/VolcanoSummit/SM_VolcanoSummit",
+			"ExportBundleChunkIds": [
+				"f751065573c7654f00000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/VolcanoSummit/Bowser_s_Castle",
+			"ExportBundleChunkIds": [
+				"a83af86381d97f3300000001"
+			],
+			"BulkDataChunkIds": [
+				"a83af86381d97f3300000002"
+			]
+		},
+		{
+			"Name": "/UGC4656101/Snowpeak/SM_Tree_2_FoliageType",
+			"ExportBundleChunkIds": [
+				"56963b4ec673c80c00000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/Snowpeak/SM_Tree_1_FoliageType",
+			"ExportBundleChunkIds": [
+				"c8eb66dd265a5ba800000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/Snowpeak/SM_SnowpeakTrack",
+			"ExportBundleChunkIds": [
+				"1756fb37ae35f53400000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/IceCavern/SM_CavernTrack",
+			"ExportBundleChunkIds": [
+				"015c612f6c8100da00000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/ToyTrackSet/SM_RocketRaceway",
+			"ExportBundleChunkIds": [
+				"71b0ac34b8c08c3400000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/IceCavern/SM_Cavern",
+			"ExportBundleChunkIds": [
+				"ec2cd47bb94c912b00000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/definition",
+			"ExportBundleChunkIds": [
+				"7985aaa26bc7934d00000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/Cascade/MI_CascadeLandscape",
+			"ExportBundleChunkIds": [
+				"ff2c7b5f6374121700000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/ForestValley/MI_Debug8Landscape",
+			"ExportBundleChunkIds": [
+				"fd60eb8785c1d2bc00000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/Cascade/Bone_Dry_Dunes_Cue",
+			"ExportBundleChunkIds": [
+				"20f2fe7f145338ac00000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/ForestValley/Toad_Harbor_Cue",
+			"ExportBundleChunkIds": [
+				"d7e5009ca6c4219400000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/CanyonLoop/Wario_Stadium_Cue",
+			"ExportBundleChunkIds": [
+				"5eb45d45ed8d285e00000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/CanyonLoop/MI_JaredLoopLandscape",
+			"ExportBundleChunkIds": [
+				"d62ff1a526ceb4a000000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/PavlovCircuit/MI_PavlovCircutLandscape",
+			"ExportBundleChunkIds": [
+				"3cd8a20bea0b28c500000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/PavlovCircuit/Mario_Circut_Cue",
+			"ExportBundleChunkIds": [
+				"9310789ab4bb155f00000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/VolcanoSummit/MI_VolcanoSummitLandscape",
+			"ExportBundleChunkIds": [
+				"399337d5cdb9489400000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/VolcanoSummit/MI_Lava",
+			"ExportBundleChunkIds": [
+				"3e5fc605723177d900000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/Snowpeak/MI_SnowpeakLandscape",
+			"ExportBundleChunkIds": [
+				"e4787d5ea87992f900000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/VolcanoSummit/Bowser_s_Castle_Cue",
+			"ExportBundleChunkIds": [
+				"ade7f14e5d7a7b5a00000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/Snowpeak/Avalanche_Speed_Cue",
+			"ExportBundleChunkIds": [
+				"aec9dfadff694e7300000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/ToyTrackSet/MI_RocketRacewayLandscape",
+			"ExportBundleChunkIds": [
+				"20d040fdf4015a1600000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/IceCavern/IceCavern_Cue",
+			"ExportBundleChunkIds": [
+				"a923f36ac50a504700000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/ToyTrackSet/Neo_Bowser_City_Cue",
+			"ExportBundleChunkIds": [
+				"1673135d85af6bf500000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/Cascade/CascadeData",
+			"ExportBundleChunkIds": [
+				"da0b958a0e956e7200000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/ForestValley/ForestValleyData",
+			"ExportBundleChunkIds": [
+				"182e89915fd34cad00000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/CanyonLoop/CanyonLoopData",
+			"ExportBundleChunkIds": [
+				"292bf3162097d29200000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/PavlovCircuit/PavlovCircuitData",
+			"ExportBundleChunkIds": [
+				"84571e85f26efd8800000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/VolcanoSummit/VolcanoSummitData",
+			"ExportBundleChunkIds": [
+				"033e251a3a94279800000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/Snowpeak/SnowpeakData",
+			"ExportBundleChunkIds": [
+				"ac303f63ba5770a600000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/IceCavern/IceCavernData",
+			"ExportBundleChunkIds": [
+				"36e08ee2adb1f56200000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/ToyTrackSet/ToyTrackSetData",
+			"ExportBundleChunkIds": [
+				"efff9c29721c457500000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/ToyTrackSet/SM_RocketRacewayLandscape",
+			"ExportBundleChunkIds": [
+				"d97298e4f97609a300000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/Snowpeak/Avalanche_Speed",
+			"ExportBundleChunkIds": [
+				"e1644b099ca7bbe800000001"
+			],
+			"BulkDataChunkIds": [
+				"e1644b099ca7bbe800000002"
+			]
+		},
+		{
+			"Name": "/UGC4656101/ToyTrackSet/T_ToyTrackSet",
+			"ExportBundleChunkIds": [
+				"40552b4e276bd49b00000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/ToyTrackSet/T_RocketRacewayLandscape",
+			"ExportBundleChunkIds": [
+				"bd3c07fd8f439b0500000001"
+			],
+			"BulkDataChunkIds": [
+				"bd3c07fd8f439b0500000002"
+			]
+		},
+		{
+			"Name": "/UGC4656101/ToyTrackSet/ToyTrackSet_BuiltData",
+			"ExportBundleChunkIds": [
+				"458cf4402d9c55d300000001"
+			],
+			"BulkDataChunkIds": [
+				"458cf4402d9c55d300000002"
+			]
+		},
+		{
+			"Name": "/UGC4656101/IceCavern/T_IceCavern",
+			"ExportBundleChunkIds": [
+				"cd983b82ebe4502e00000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/IceCavern/IceCavern_BuiltData",
+			"ExportBundleChunkIds": [
+				"e6ecb3fcce8bab7c00000001"
+			],
+			"BulkDataChunkIds": [
+				"e6ecb3fcce8bab7c00000002"
+			]
+		},
+		{
+			"Name": "/UGC4656101/IceCavern/IceCavernMusic",
+			"ExportBundleChunkIds": [
+				"b164f85e3ed7727600000001"
+			],
+			"BulkDataChunkIds": [
+				"b164f85e3ed7727600000002"
+			]
+		},
+		{
+			"Name": "/UGC4656101/ToyTrackSet/Neo_Bowser_City",
+			"ExportBundleChunkIds": [
+				"db71d954f3a7f32900000001"
+			],
+			"BulkDataChunkIds": [
+				"db71d954f3a7f32900000002"
+			]
+		},
+		{
+			"Name": "/UGC4656101/Cascade/SM_CascadeLandscape",
+			"ExportBundleChunkIds": [
+				"567aefac8a10df8800000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/ForestValley/SM_Debug8Landscape",
+			"ExportBundleChunkIds": [
+				"c37cf05a8e9cc5f000000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/CanyonLoop/SM_JaredLoopLandscape",
+			"ExportBundleChunkIds": [
+				"78a611abcfbf62ef00000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/PavlovCircuit/SM_PavlovCircuitLandscape",
+			"ExportBundleChunkIds": [
+				"76ad8f9c3c1e7b5900000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/VolcanoSummit/SM_VolcanoSummitLandscape",
+			"ExportBundleChunkIds": [
+				"90432804175faa5500000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/Snowpeak/SM_SnowpeakLandscape",
+			"ExportBundleChunkIds": [
+				"b06d55f5d7df6b6200000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/IceCavern/SM_IceCavernTerrain",
+			"ExportBundleChunkIds": [
+				"f9be26ab83ce094200000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/Cascade/Cascade",
+			"ExportBundleChunkIds": [
+				"33c80b5e041c803900000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/ForestValley/ForestValley",
+			"ExportBundleChunkIds": [
+				"9bbd3b97bcb8c2cc00000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/CanyonLoop/CanyonLoop",
+			"ExportBundleChunkIds": [
+				"08b7b268f4b8921700000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/PavlovCircuit/PavlovCircuit",
+			"ExportBundleChunkIds": [
+				"b967ec33eadb148000000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/VolcanoSummit/VolcanoSummit",
+			"ExportBundleChunkIds": [
+				"6211df89414c510400000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/Snowpeak/Snowpeak",
+			"ExportBundleChunkIds": [
+				"3705f7d9c960c8df00000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/IceCavern/IceCavern",
+			"ExportBundleChunkIds": [
+				"0f098a95168bd7ab00000001"
+			]
+		},
+		{
+			"Name": "/UGC4656101/ToyTrackSet/ToyTrackSet",
+			"ExportBundleChunkIds": [
+				"67ef591ce9ce4ef300000001"
+			]
+		},
+		{
+			"Name": "/GLTFImporter/PerceivedBrightness",
+			"ExportBundleChunkIds": [
+				"feccd24e97052c7800000001"
+			]
+		},
+		{
+			"Name": "/Niagara/DefaultAssets/DefaultSpriteMaterial",
+			"ExportBundleChunkIds": [
+				"33014f0ae881a3a200000001"
+			]
+		},
+		{
+			"Name": "/Niagara/DynamicInputs/TypeConversions/Vector2DFromFloat"
+		},
+		{
+			"Name": "/Niagara/DynamicInputs/UniformRange/V2/RandomRangeFloat"
+		},
+		{
+			"Name": "/Niagara/DynamicInputs/UniformRange/V2/RandomRangeVector"
+		},
+		{
+			"Name": "/Niagara/Modules/Spawn/Location/V2/ShapeLocation"
+		},
+		{
+			"Name": "/Niagara/Functions/NormalizedExecutionIndex"
+		},
+		{
+			"Name": "/Niagara/Functions/ParametricTorus"
+		},
+		{
+			"Name": "/Niagara/Functions/ParametricTorusKnot"
+		},
+		{
+			"Name": "/Niagara/Functions/PolarToCartesianCoordinates"
+		},
+		{
+			"Name": "/Niagara/Functions/Rotation/RotateVector2D"
+		},
+		{
+			"Name": "/Niagara/Functions/SphericalToCartesianCoordinates"
+		},
+		{
+			"Name": "/Niagara/Functions/V2/RemapRange"
+		},
+		{
+			"Name": "/Niagara/Enums/ENiagara_AttributeSamplingApplyOutput",
+			"ExportBundleChunkIds": [
+				"6942f8168c428dc300000001"
+			]
+		},
+		{
+			"Name": "/Niagara/Enums/ENiagaraShapeTorusMode",
+			"ExportBundleChunkIds": [
+				"a1d0e5eb623378d200000001"
+			]
+		},
+		{
+			"Name": "/Niagara/Enums/ENiagaraSphereDistributionMode",
+			"ExportBundleChunkIds": [
+				"a010c168a4039db900000001"
+			]
+		},
+		{
+			"Name": "/Niagara/Enums/ENiagaraTorusDistributionMode",
+			"ExportBundleChunkIds": [
+				"db927cfb04c3181c00000001"
+			]
+		},
+		{
+			"Name": "/Niagara/Enums/Location/ENiagara_BoxPlaneMode",
+			"ExportBundleChunkIds": [
+				"95879af688beefca00000001"
+			]
+		},
+		{
+			"Name": "/Niagara/Enums/Location/ENiagara_ConeMode",
+			"ExportBundleChunkIds": [
+				"1ec669cf9ab32e9200000001"
+			]
+		},
+		{
+			"Name": "/Niagara/Enums/Location/ENiagara_CylinderMode",
+			"ExportBundleChunkIds": [
+				"6da8969825749cd800000001"
+			]
+		},
+		{
+			"Name": "/Niagara/Enums/Location/ENiagara_LocationShapes",
+			"ExportBundleChunkIds": [
+				"edf9e6f5e7f91cb500000001"
+			]
+		},
+		{
+			"Name": "/Niagara/Enums/Location/ENiagaraRingDiscMode",
+			"ExportBundleChunkIds": [
+				"4754ff1a65a0526e00000001"
+			]
+		},
+		{
+			"Name": "/Niagara/Enums/Transforms/ENiagara_OffsetMode",
+			"ExportBundleChunkIds": [
+				"5ca3bfb86233f5dd00000001"
+			]
+		},
+		{
+			"Name": "/Niagara/Enums/Transforms/ENiagara_ScaleMode",
+			"ExportBundleChunkIds": [
+				"277e8cde468d29f200000001"
+			]
+		},
+		{
+			"Name": "/Niagara/Enums/Transforms/ENiagara_TransformOrder",
+			"ExportBundleChunkIds": [
+				"7a00aa76fcf1cec000000001"
+			]
+		},
+		{
+			"Name": "/Niagara/Enums/Transforms/ENiagara_TransformType",
+			"ExportBundleChunkIds": [
+				"e070ebd8dbab094500000001"
+			]
+		},
+		{
+			"Name": "/Niagara/Modules/Update/Forces/AerodynamicDrag"
+		},
+		{
+			"Name": "/Niagara/Enums/ENiagaraAerodynamicDragPivotMode",
+			"ExportBundleChunkIds": [
+				"26c033bb58ba020f00000001"
+			]
+		},
+		{
+			"Name": "/Niagara/Enums/ENiagaraDragCoefficientShapeMode",
+			"ExportBundleChunkIds": [
+				"544b2a184903e33600000001"
+			]
+		},
+		{
+			"Name": "/Niagara/Modules/Update/Forces/WindForce"
+		},
+		{
+			"Name": "/Niagara/Functions/DirectionAndLength"
+		},
+		{
+			"Name": "/Niagara/Enums/ENiagaraCurlNoiseQuality",
+			"ExportBundleChunkIds": [
+				"7f0cd591e5f21c8c00000001"
+			]
+		},
+		{
+			"Name": "/Niagara/Enums/Wind/ENiagaraWindCombingMode",
+			"ExportBundleChunkIds": [
+				"0a01553976da367200000001"
+			]
+		},
+		{
+			"Name": "/Niagara/Enums/Wind/ENiagaraWindFrictionDistanceMode",
+			"ExportBundleChunkIds": [
+				"c68631e009a55c1000000001"
+			]
+		},
+		{
+			"Name": "/Niagara/Enums/Wind/ENiagaraWindFrictionMode",
+			"ExportBundleChunkIds": [
+				"4bca6632d49743dd00000001"
+			]
+		},
+		{
+			"Name": "/Niagara/Enums/Wind/ENiagaraWindGroundMaskMode",
+			"ExportBundleChunkIds": [
+				"5b669ef0c5f98f2800000001"
+			]
+		},
+		{
+			"Name": "/Niagara/Enums/Wind/ENiagaraWindOffsetMode",
+			"ExportBundleChunkIds": [
+				"b3c80243ff45450000000001"
+			]
+		},
+		{
+			"Name": "/Niagara/Enums/Wind/ENiagaraWindTurbulenceContributionMode",
+			"ExportBundleChunkIds": [
+				"ab623204312d324700000001"
+			]
+		},
+		{
+			"Name": "/Niagara/Enums/Wind/ENiagaraWindTurbulenceFrequencyMode",
+			"ExportBundleChunkIds": [
+				"7190b2bae1260bc600000001"
+			]
+		},
+		{
+			"Name": "/Niagara/Enums/Wind/ENiagaraWindTurbulenceMode",
+			"ExportBundleChunkIds": [
+				"b42e2403f3f35f1f00000001"
+			]
+		},
+		{
+			"Name": "/Niagara/VectorFields/Assets/TilingCurl16",
+			"ExportBundleChunkIds": [
+				"110a6ebac442f41c00000001"
+			]
+		},
+		{
+			"Name": "/Niagara/VectorFields/Assets/TilingCurl32",
+			"ExportBundleChunkIds": [
+				"a835619b73eeaa1600000001"
+			]
+		},
+		{
+			"Name": "/Niagara/VectorFields/Assets/TilingCurl64",
+			"ExportBundleChunkIds": [
+				"7bf38c99711fc2ab00000001"
+			]
+		},
+		{
+			"Name": "/Niagara/Modules/Update/Size/ScaleSpriteSize"
+		},
+		{
+			"Name": "/Niagara/Enums/SpriteRenderer/ENiagara_ScaleSpriteSize",
+			"ExportBundleChunkIds": [
+				"d544b77d346c2dc300000001"
+			]
+		},
+		{
+			"Name": "/Niagara/Modules/Emitter/SpawnBurst_Instantaneous"
+		},
+		{
+			"Name": "/Niagara/DynamicInputs/Multiply/Multiply_VectorByFloat"
+		},
+		{
+			"Name": "/Niagara/Modules/Beams/BeamEmitterSetup"
+		},
+		{
+			"Name": "/Niagara/DynamicInputs/Helpers/SimulationPosition"
+		},
+		{
+			"Name": "/Niagara/Modules/Beams/BeamWidth"
+		},
+		{
+			"Name": "/Niagara/Modules/Beams/SpawnBeam"
+		},
+		{
+			"Name": "/Niagara/Functions/Spline/FindPositionOnBezierSpline"
+		},
+		{
+			"Name": "/Niagara/Modules/Beams/UpdateBeam"
+		},
+		{
+			"Name": "/Niagara/DefaultAssets/DefaultRIbbonMaterial",
+			"ExportBundleChunkIds": [
+				"f7987a39592d79c000000001"
+			]
+		}
+	]
+}

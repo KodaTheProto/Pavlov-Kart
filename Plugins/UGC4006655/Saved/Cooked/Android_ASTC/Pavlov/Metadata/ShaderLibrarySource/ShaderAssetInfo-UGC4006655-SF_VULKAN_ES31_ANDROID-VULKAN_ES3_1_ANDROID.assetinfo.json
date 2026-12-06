@@ -1,0 +1,17 @@
+{
+	"AssetInfoVersion": 2,
+	"ShaderCodeToAssets": [
+		{
+			"ShaderMapHash": "36EFD48B2E98ED2EB111676F5D23CAB4C7D549B2",
+			"Assets": [
+				"/UGC4006655/Materials/M_MaterialBasic"
+			]
+		},
+		{
+			"ShaderMapHash": "847FEA37082000E70C907C11FCAFD22823D104D6",
+			"Assets": [
+				"/UGC4006655/Materials/M_VehicleMaster"
+			]
+		}
+	]
+}

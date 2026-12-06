@@ -1,0 +1,35 @@
+{
+	"AssetInfoVersion": 2,
+	"ShaderCodeToAssets": [
+		{
+			"ShaderMapHash": "9E0E60C3E45F2F8257E7862691953FB4905E036E",
+			"Assets": [
+				"/UGC4656209/GalacticHighway/M_GalacticHighway"
+			]
+		},
+		{
+			"ShaderMapHash": "80053C99C0F35A484B4193C4ACDE843A1522BCF2",
+			"Assets": [
+				"/UGC4656209/CrimsonSky/Props/M_Portal"
+			]
+		},
+		{
+			"ShaderMapHash": "37C155D3749E549C898B72883D797B2EC3544199",
+			"Assets": [
+				"/UGC4656209/GalacticHighway/M_Rainbow"
+			]
+		},
+		{
+			"ShaderMapHash": "48EAFD03117DFF15FAAAC8C7F9000A5DA1603274",
+			"Assets": [
+				"/Niagara/DefaultAssets/DefaultSpriteMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "7A73B26C0D2717EF4759D3BA7CCD04305ABCC852",
+			"Assets": [
+				"/Niagara/DefaultAssets/DefaultRIbbonMaterial"
+			]
+		}
+	]
+}
