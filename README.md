@@ -1,6 +1,8 @@
 # Pavlov-Kart
 Project files for the Pavlov Kart custom game mode.
 
+Just throw all the UGCs into your plugins folder and it should just work.
+
 ## Pavlov Kart UGCs
 - UGC3252855 Is for the core Pavlov Kart game mode and functionality.
 - UGC4656101 Contains all the content for the first track pack.
